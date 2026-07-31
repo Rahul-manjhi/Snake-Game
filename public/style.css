@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+body {
+    background-color: #0b0f19;
+    font-family: 'Orbitron', sans-serif;
+    color: #00ffcc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.game-wrapper {
+    background: linear-gradient(135deg, #111827, #1f2937);
+    padding: 25px;
+    border-radius: 16px;
+    box-shadow: 0 0 30px rgba(0, 255, 204, 0.15);
+    border: 2px solid #1f2937;
+    text-align: center;
+}
+header h1 {
+    font-size: 26px;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+    color: #00ffcc;
+    text-shadow: 0 0 10px rgba(0, 255, 204, 0.5);
+}
+.stats-panel {
+    display: flex;
+    justify-content: space-around;
+    background: #0f172a;
+    padding: 10px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 15px;
+    border: 1px solid #334155;
+}
+.canvas-container {
+    position: relative;
+    display: inline-block;
+    border: 3px solid #00ffcc;
+    border-radius: 8px;
+    box-shadow: 0 0 20px rgba(0, 255, 204, 0.3);
+    background-color: #020617;
+}
+canvas {
+    display: block;
+}
+.overlay {
+    position: absolute;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(2, 6, 23, 0.85);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: #fff;
+    transition: opacity 0.3s ease;
+}
+.overlay.hidden {
+    opacity: 0;
+    pointer-events: none;
+}
+.overlay h2 {
+    font-size: 28px;
+    color: #ff0055;
+    text-shadow: 0 0 10px rgba(255, 0, 85, 0.6);
+    margin-bottom: 8px;
+}
+.overlay p {
+    font-size: 14px;
+    color: #94a3b8;
+}
+.control-panel {
+    margin-top: 18px;
+    display: flex;
+    gap: 10px;
+    justify-content: center;
+}
+.btn {
+    padding: 10px 16px;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 12px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    color: #fff;
+}
+.btn-new { background: #10b981; }
+.btn-new:hover { background: #059669; box-shadow: 0 0 10px #10b981; }
+
+.btn-save { background: #3b82f6; }
+.btn-save:hover { background: #2563eb; box-shadow: 0 0 10px #3b82f6; }
+
+.btn-load { background: #8b5cf6; }
+.btn-load:hover { background: #7c3aed; box-shadow: 0 0 10px #8b5cf6; }
+
+.btn-quit { background: #ef4444; }
+.btn-quit:hover { background: #dc2626; box-shadow: 0 0 10px #ef4444; }

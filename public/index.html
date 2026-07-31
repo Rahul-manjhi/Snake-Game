@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyberpunk HD Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="game-wrapper">
+        <header>
+            <h1>CYBER :: SNAKE</h1>
+            <div class="stats-panel">
+                <div class="stat-box">SCORE: <span id="score">0</span></div>
+                <div class="stat-box">HIGH SCORE: <span id="highScore">0</span></div>
+            </div>
+        </header>
+
+        <div class="canvas-container">
+            <canvas id="gameCanvas" width="480" height="480"></canvas>
+            <div id="overlayScreen" class="overlay">
+                <h2 id="overlayTitle">READY TO PLAY</h2>
+                <p id="overlaySub">Use Arrow Keys to Move</p>
+            </div>
+        </div>
+
+        <div class="control-panel">
+            <button class="btn btn-new" onclick="startNewGame()">New Game</button>
+            <button class="btn btn-save" onclick="saveGameToServer()">Save Game</button>
+            <button class="btn btn-load" onclick="loadGameFromServer()">Load Game</button>
+            <button class="btn btn-quit" onclick="quitGame()">Quit</button>
+        </div>
+    </div>
+
+    <audio id="eatSound" src="sounds/eat.mp3"></audio>
+    <audio id="overSound" src="sounds/gameover.mp3"></audio>
+
+    <script src="script.js"></script>
+</body>
+</html>
